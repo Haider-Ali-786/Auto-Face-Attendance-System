@@ -6,6 +6,18 @@ A Windows desktop application that recognises faces from a live webcam feed and 
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.14-5C3EE8?logo=opencv&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)
 
+## Screenshots
+
+**Attendance confirmed:** a recognised person is marked present and added to today's log.
+
+![Application window showing a recognised person and the attendance confirmed card](screenshots/attendance-confirmed.png)
+
+**Unknown face:** a person who is not in the model is outlined in red and not recorded.
+
+![Application window showing one recognised person and one unknown person outlined in red](screenshots/unknown-face.png)
+
+*Screenshots show the application interface with illustrated faces and sample data to protect privacy.*
+
 ## Features
 
 - **Automatic marking:** each person is marked present once per day, with the date and time.
@@ -113,6 +125,7 @@ These settings are at the top of `attendance_core.py`:
 ├── train.py              Builds the face model from photos
 ├── attendance_core.py    Recognition, camera and attendance logic
 ├── requirements.txt      Python dependencies
+├── screenshots/          Images used in this README
 ├── setup.bat             Installs the project
 ├── train.bat             Trains the model
 └── run.bat               Starts the desktop application
