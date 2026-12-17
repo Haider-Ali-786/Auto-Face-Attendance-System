@@ -1,0 +1,13 @@
+# Tested with Python 3.11 (64-bit, Windows). Install with setup.bat.
+# face_recognition itself is installed separately with --no-deps, because it
+# asks for "dlib" (needs a C++ compiler) while dlib-bin is the prebuilt version.
+dlib-bin==20.0.1.post1
+numpy==2.4.6
+opencv-python==4.14.0.94
+customtkinter==5.2.2
+pandas==3.1.2
+Pillow==13.0.0
+tqdm
+Click
+setuptools<81
+face_recognition_models==0.3.0

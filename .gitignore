@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Private data: face photos, face encodings, attendance records
+Dataset/
+*.pkl
+Attendance*.csv
+
+# Local backups and debug logs
+backup_original/
+*debug_output.txt
