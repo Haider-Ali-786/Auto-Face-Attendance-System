@@ -10,10 +10,10 @@ from attendance_core import (AttendanceLog, BackgroundRecognizer, draw_results,
                              load_model, open_camera)
 
 ctk.set_appearance_mode("Light")
-ctk.set_default_color_theme("blue")
+ctk.set_default_color_theme("blue") 
 
 CONFIRM_CARD_MS = 3000     # how long the "attendance confirmed" card stays visible
-CAMERA_COUNT = 3           # camera numbers tried by the "Switch camera" button
+CAMERA_COUNT = 3           # camera numbers tried by the "Switch camera"  button
 
 
 class AttendanceApp(ctk.CTk):
