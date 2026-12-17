@@ -154,3 +154,7 @@ These settings are at the top of `attendance_core.py`:
 ## Author
 
 **Haider Ali**: [@Haider-Ali-786](https://github.com/Haider-Ali-786)
+
+## Contributors
+
+- **Dilawar Abbas**
